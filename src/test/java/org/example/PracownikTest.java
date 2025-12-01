@@ -1,5 +1,7 @@
 package org.example;
 
+import org.example.model.Pracownik;
+import org.example.model.Stanowisko;
 import org.junit.jupiter.api.Test;
 
 import java.time.LocalDate;

@@ -1,4 +1,4 @@
-package org.example;
+package org.example.model;
 
 public enum Stanowisko {
     PREZES(25000, 5),

@@ -1,4 +1,5 @@
 package org.example;
+import org.example.model.Stanowisko;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 

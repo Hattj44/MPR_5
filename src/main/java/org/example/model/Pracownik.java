@@ -1,4 +1,4 @@
-package org.example;
+package org.example.model;
 
 import java.time.LocalDate;
 import java.util.Objects;
@@ -23,6 +23,9 @@ public class Pracownik {
 
     public String getImieNazwisko() {
         return imieNazwisko;
+    }
+    public void setImieNazwisko(String imieNazwisko) {
+        this.imieNazwisko = imieNazwisko;
     }
 
     public String getAdresEmail() {

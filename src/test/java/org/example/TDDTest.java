@@ -1,6 +1,9 @@
 package org.example;
 
 
+import org.example.core.ZarzadzaniePracownikami;
+import org.example.model.Pracownik;
+import org.example.model.Stanowisko;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

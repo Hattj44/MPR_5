@@ -1,4 +1,8 @@
-package org.example;
+package org.example.core;
+
+import org.example.model.Pracownik;
+import org.example.model.Stanowisko;
+import org.example.model.ZespolProjektowy;
 
 import java.time.LocalDate;
 import java.time.Period;
